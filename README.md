@@ -94,3 +94,11 @@ dotnet build RhinoCraft.csproj -c Release
 ## 📄 开源协议 (License)
 
 本项目基于 [MIT License](LICENSE) 开源，欢迎自由使用、修改、提交 Issue 与 Pull Request！
+
+---
+
+## 👋 关于作者与交流 (Author & Contact)
+
+- 📢 **微信公众号**：**咕咕的建筑日记**（更多建筑数字化、Rhino 插件与好玩的精彩内容欢迎关注！）
+- 📍 **日常出没 / 办公地点**：**浙江大学紫金港校区 · 月牙楼** —— 没事干欢迎随时过来串门闲聊、喝茶吹水！☕<img width="1895" height="1035" alt="30ac3cdcfb2310f20128441e9e7f9f5" src="https://github.com/user-attachments/assets/5838cf77-d4e2-4711-bbde-e5118f7298fe" />
+
