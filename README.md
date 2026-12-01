@@ -1,4 +1,5 @@
 # ⛏ RhinoCraft
+<img width="1919" height="1041" alt="image" src="https://github.com/user-attachments/assets/7d07db98-c305-4191-8dde-dd722ad28452" />
 
 **Walk, Run, Jump, Fly & Build inside Rhino 8 — Minecraft-style First/Third Person Play Mode with a Lightweight Chunked GPU Shadow Engine.**
 
