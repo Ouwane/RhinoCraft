@@ -1,0 +1,14 @@
+# Build intermediate & backup outputs
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.old*
+bin/Debug/
+bin/Release/*.pdb
+bin/Release/*.old*
+
+# OS files
+Thumbs.db
+.DS_Store
